@@ -6,9 +6,10 @@ Theorizer is a score annotation and pattern detection web application that helps
 2. ## A production Readme.
 3. ## Hosting on Heroku.
 4. ## Song CRUD (Read, Write, Update, Delete)
-    1. Users can upload a midi score and select notes by clicking on a buttons. 
-    2. Adequate Styling
-    3. Smooth, bug-free navigation
+    1. Users can upload a midi score and select notes by clicking on notes.
+    2. Users annotations will be saved with the score.
+    3. Adequate Styling
+    4. Smooth, bug-free navigation.
 5. ## Virtual Piano 
     1. Users can select notes and get an live-analysis of musical information. 
     2. Virtual piano is responsive to screen size.
