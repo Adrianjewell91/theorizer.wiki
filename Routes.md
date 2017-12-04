@@ -17,5 +17,5 @@
 
 ## Frontend Endpoints
 
-/ 
-/mainpage
+* /splash
+* /mainpage
