@@ -3,21 +3,28 @@
 ## Functional Component Hierarchy
 * `Root`
     * `App`
-        * `Navbar`
+        * `Navbar` (does not display on splash page)
         * `MainPage`
         * `Footer`
 
+## Splash/Login
+* `SplashContainer` + `Splash`
+    * `SessionFormHolder`
+        * `LoginFormContainer` + `SignUpFormContainer` + `SessionForm`
+
 ## NavBar
-* `SessionInfoContainer` + `SessionInfo` 
+* `SessionInformationContainer` + `SessionInformation` 
 
 ## Musical Score
-* `SearchContainer`
-* `AnalysisBoxContainer` + `AnalysisBox`
-* `RenderScoreContainer` + `RenderScore`
+* `MainPageContainer' + `MainPage`
+    * `SearchContainer`
+    * `AnalysisBoxContainer` + `AnalysisBox`
+    * `RenderScoreContainer` + `RenderScore`
         
 ## Virtual Piano 
-   * `VirtualPianoContainer` + `VirtualPiano`
-      * `PlaybackButtons`
-      * `PianoLayout`
+* `VirtualPianoContainer` + `VirtualPiano`
+   * `PlaybackButtons`
+   * `PianoLayoutContainer` + `PianoLayout`
+
 ## Footer
 * `Footer`
