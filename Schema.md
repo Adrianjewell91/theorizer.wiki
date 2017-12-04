@@ -7,7 +7,7 @@
 | :title       | string    | not null, indexed     |
 | :user_id     | string    | not null              |
 
-* `scores` has `has_attached_file` for profile source_url, How to do connect AWS simple storage through Django current under review. Other option is to simply store a Midi file information in the database.
+* `scores` has `has_attached_file` for profile source_url, How to do connect AWS simple storage through Django currently under review. Other option is to simply store a Midi file information in the database.
 * index on `[:user_id, :title], unique: true`
 
 ## `annotations`
