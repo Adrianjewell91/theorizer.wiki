@@ -16,6 +16,6 @@ Theorizer is a score annotation and pattern detection web application that helps
 6. ## Midi Play-Back 
     1. Users can play a midi score in real time.
     2. Notes currently being played will show up on the virtual piano. 
-7. Stylistically Appealing
+7. ## Stylistically Appealing
     1. Theorizer will have an attractive UI design and use Material UI principles.
    
